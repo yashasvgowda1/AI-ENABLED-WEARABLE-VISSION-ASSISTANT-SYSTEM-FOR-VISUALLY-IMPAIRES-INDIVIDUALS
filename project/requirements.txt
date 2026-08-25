@@ -1,0 +1,12 @@
+ultralytics
+opencv-python
+easyocr
+gTTS
+pyttsx3
+torch
+torchvision
+numpy
+Pillow
+matplotlib
+pandas
+imutils
