@@ -1,0 +1,26 @@
+RASPBERRY PI ZERO W
+                         │
+       ┌─────────────────┼─────────────────┐
+       │                 │                 │
+   Pi Camera         HC-SR04        Bluetooth
+       │                 │           Earphones
+       │                 │                 │
+       └──────────┬──────┘                 │
+                  ▼                        │
+             Image/Sensor                 │
+               Data                       │
+                  │                        │
+                  ▼                        │
+             AI PROCESSING ◄───────────────┘
+           (laptop/stronger device)
+                  │
+          YOLOv8 + EasyOCR
+                  │
+                  ▼
+             Decision
+                  │
+                  ▼
+            Speech Output
+                  │
+                  ▼
+          Bluetooth Earphones
