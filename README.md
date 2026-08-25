@@ -53,4 +53,4 @@ Currently under development.
 
 ## Author
 
-AI Smart Glasses Project
+Yashas v gowda
